@@ -87,4 +87,5 @@ This project was built to practice core Java fundamentals:
 
 ## Author
 
+Saos-EBB
 Built as a learning project to practice Java fundamentals.
