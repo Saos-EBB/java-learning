@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/26226177/README.md)
 # 🔗 Doubly Linked List
 
 Generische doppelt verkettete Liste in Java – mit einer Queue die darauf aufbaut.

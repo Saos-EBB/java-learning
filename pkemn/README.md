@@ -79,8 +79,8 @@ The project is split into three layers:
 
 ```bash
 # Clone the repository
-git clone https://github.com/Saos-EBB/pkemn.git
-cd pkemn
+git clone https://github.com/Saos-EBB/java-learning.git
+cd java-learning/pkemn
 
 # Compile
 javac -d out src/**/*.java
