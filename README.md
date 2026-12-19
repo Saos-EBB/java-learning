@@ -57,7 +57,7 @@ Most programs are plain `.java` files without a build tool. Commands as given in
 ```bash
 # data structures demo
 cd custom-datastructures/datastructures
-javac *.java && java Main
+javac Main.java MyDoubleLinkedList.java MyQueue.java Node.java && java Main
 
 # RPN calculator
 cd rpn-calculator/RPNRechner
