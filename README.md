@@ -20,7 +20,7 @@ Then, for a bigger program: **[pkemn](pkemn/)**, a turn-based Pokémon battle si
 - **Why:** I wanted to understand what Java collections do underneath instead of only calling them, and to practise OOP on programs bigger than one file.
 - **What I built:** Seven folders in order of growth: raw first steps, small games, hand-built list/stack/queue, an RPN calculator, a person-management module with custom exceptions and Streams, a battle simulator, and Maven exercises with JUnit.
 - **The hard part:** Getting the data structures right at the edges. In `MyDoubleLinkedList`, `tail()` used to walk from the head instead of returning the tail pointer (fixed, commented in the code). In the RPN calculator, negative numbers were first parsed as unknown operators and division by zero broke the stack; both are fixed so the stack stays unchanged on error.
-- **Next:** Not continued here. The later work builds on these basics: [YourBrand.Java](https://github.com/Saos-EBB/YourBrand.Java), [JoBBoT](https://github.com/Saos-EBB/JoBBoT), [ARTEXLight](https://github.com/Saos-EBB/ARTEXLight).
+- **Next:** Not continued here. The later work builds on these basics: [YourBrand.Java](https://github.com/Saos-EBB/YourBrand.Java), [JoB.BoT](https://github.com/Saos-EBB/JoB.BoT), [ARTEXLight](https://github.com/Saos-EBB/ARTEXLight).
 
 Built with Claude Code as a helper. I decide, review and test.
 

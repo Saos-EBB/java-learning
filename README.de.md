@@ -20,7 +20,7 @@ Als größeres Programm danach: **[pkemn](pkemn/)**, ein rundenbasierter Pokémo
 - **Warum:** Ich wollte verstehen, was Java-Collections darunter tun, statt sie nur aufzurufen, und OOP an Programmen üben, die größer sind als eine Datei.
 - **Was ich gebaut habe:** Sieben Ordner in der Reihenfolge ihres Wachstums: rohe erste Schritte, kleine Spiele, selbstgebaute Liste/Stack/Queue, ein RPN-Rechner, eine Personenverwaltung mit eigenen Exceptions und Streams, ein Kampfsimulator und Maven-Übungen mit JUnit.
 - **Der schwierigste Teil:** Die Datenstrukturen an den Rändern richtig zu bekommen. In `MyDoubleLinkedList` lief `tail()` zuerst vom Kopf durch die Liste, statt den Tail-Zeiger zurückzugeben (behoben, im Code kommentiert). Im RPN-Rechner wurden negative Zahlen zuerst als unbekannte Operatoren gelesen, und Division durch null zerstörte den Stack; beides ist behoben, der Stack bleibt bei Fehlern unverändert.
-- **Als Nächstes:** Hier nicht fortgeführt. Die späteren Arbeiten bauen auf diesen Grundlagen auf: [YourBrand.Java](https://github.com/Saos-EBB/YourBrand.Java), [JoBBoT](https://github.com/Saos-EBB/JoBBoT), [ARTEXLight](https://github.com/Saos-EBB/ARTEXLight).
+- **Als Nächstes:** Hier nicht fortgeführt. Die späteren Arbeiten bauen auf diesen Grundlagen auf: [YourBrand.Java](https://github.com/Saos-EBB/YourBrand.Java), [JoB.BoT](https://github.com/Saos-EBB/JoB.BoT), [ARTEXLight](https://github.com/Saos-EBB/ARTEXLight).
 
 Mit Claude Code als Helfer gebaut. Ich entscheide, prüfe und teste.
 
