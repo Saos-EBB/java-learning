@@ -140,7 +140,7 @@ This project was built to practice core OOP principles:
 
 The **code** is my own and licensed under [MIT](LICENSE).
 
-The **game data** is not mine and is **not** covered by the MIT license. It comes from the Pokémon games (© Nintendo / Game Freak / Creatures Inc. / The Pokémon Company) and is used here only for learning, as plain text:
+The **game data** is not mine and is **not** covered by the MIT license. The values are taken from the official stats of the Pokémon games (© Nintendo / Game Freak / Creatures Inc. / The Pokémon Company); I typed the CSV files together myself from those stats. They are used here only for learning, as plain text:
 
 | File | What's in it |
 |---|---|

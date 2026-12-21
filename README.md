@@ -73,7 +73,7 @@ mvn test
 ## Notes
 
 - Code comments and some folder READMEs are in German, as I learned in a German-language training.
-- `pkemn` contains Pokémon names and stats as plain-text learning data. These are not mine and not covered by the code license. It is a non-commercial fan project, not affiliated with Nintendo, Game Freak, Creatures or The Pokémon Company.
+- `pkemn` contains Pokémon names and stats as plain-text learning data, put together by me from the official game stats. These are not mine and not covered by the code license. It is a non-commercial fan project, not affiliated with Nintendo, Game Freak, Creatures or The Pokémon Company.
 - Since the repo is archived, it is read-only.
 
 ## License

@@ -73,7 +73,7 @@ mvn test
 ## Hinweise
 
 - Kommentare im Code und einige Ordner-READMEs sind auf Deutsch, weil ich in einer deutschsprachigen Ausbildung gelernt habe.
-- `pkemn` enthält Pokémon-Namen und -Werte als Klartext-Lerndaten. Diese gehören nicht mir und fallen nicht unter die Code-Lizenz. Es ist ein nichtkommerzielles Fanprojekt ohne Verbindung zu Nintendo, Game Freak, Creatures oder The Pokémon Company.
+- `pkemn` enthält Pokémon-Namen und -Werte als Klartext-Lerndaten, von mir selbst aus den offiziellen Spielwerten zusammengestellt. Diese gehören nicht mir und fallen nicht unter die Code-Lizenz. Es ist ein nichtkommerzielles Fanprojekt ohne Verbindung zu Nintendo, Game Freak, Creatures oder The Pokémon Company.
 - Da das Repo archiviert ist, ist es schreibgeschützt.
 
 ## Lizenz
